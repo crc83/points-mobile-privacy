@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Points (Точки) Privacy Policy — what the game stores on your device, what is sent during online play, and what we do not collect.">
+    <title>Privacy Policy — Points (Точки)</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="images/icon.png">
+    <link rel="apple-touch-icon" href="images/icon.png">
+
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ==========================================
+           CSS Variables — Points cyan accent on light bg
+           ========================================== */
+        :root {
+            --primary-color: #0891b2;
+            --primary-dark: #0e7490;
+            --primary-light: #22d3ee;
+            --accent-color: #06b6d4;
+            --text-dark: #1f2937;
+            --text-light: #6b7280;
+            --bg-light: #f8fafc;
+            --bg-white: #ffffff;
+            --border-color: #e5e7eb;
+            --shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            --shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.12);
+            --transition: all 0.3s ease;
+        }
+
+        /* ==========================================
+           Reset & Base Styles
+           ========================================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            color: var(--text-dark);
+            line-height: 1.7;
+            background: var(--bg-light);
+        }
+
+        /* ==========================================
+           Header
+           ========================================== */
+        .header {
+            background: var(--bg-white);
+            box-shadow: var(--shadow);
+            padding: 1.5rem 0;
+        }
+
+        .header-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .logo {
+            width: 48px;
+            height: 48px;
+            border-radius: 10px;
+        }
+
+        .brand {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .brand-name {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        .brand-tagline {
+            font-size: 0.875rem;
+            color: var(--text-light);
+        }
+
+        /* ==========================================
+           Main Container
+           ========================================== */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        /* ==========================================
+           Page Header
+           ========================================== */
+        .page-header {
+            margin-bottom: 48px;
+            animation: fadeUp 0.6s ease both;
+        }
+
+        .page-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .page-title .material-icons {
+            font-size: 40px;
+            color: var(--primary-color);
+        }
+
+        .page-meta {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            font-size: 0.875rem;
+            color: var(--text-light);
+        }
+
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .meta-item .material-icons {
+            font-size: 18px;
+            color: var(--primary-color);
+        }
+
+        /* ==========================================
+           Sections
+           ========================================== */
+        section {
+            margin-bottom: 48px;
+            animation: fadeUp 0.6s ease both;
+        }
+
+        section:nth-child(2) { animation-delay: 0.05s; }
+        section:nth-child(3) { animation-delay: 0.1s; }
+        section:nth-child(4) { animation-delay: 0.15s; }
+        section:nth-child(5) { animation-delay: 0.2s; }
+        section:nth-child(6) { animation-delay: 0.25s; }
+        section:nth-child(7) { animation-delay: 0.3s; }
+        section:nth-child(8) { animation-delay: 0.35s; }
+        section:nth-child(9) { animation-delay: 0.4s; }
+        section:nth-child(10) { animation-delay: 0.45s; }
+        section:nth-child(11) { animation-delay: 0.5s; }
+
+        .section-title {
+            font-size: 1.75rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .section-title .material-icons {
+            font-size: 32px;
+            color: var(--primary-color);
+        }
+
+        .section-subtitle {
+            font-size: 1.125rem;
+            font-weight: 500;
+            color: var(--text-dark);
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        /* ==========================================
+           Cards
+           ========================================== */
+        .card {
+            background: var(--bg-white);
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: var(--shadow);
+            margin-bottom: 1.5rem;
+        }
+
+        .card p {
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+
+        .card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .card ul {
+            margin: 1rem 0;
+            padding-left: 1.5rem;
+        }
+
+        .card li {
+            margin-bottom: 0.75rem;
+            line-height: 1.8;
+        }
+
+        .card code {
+            background: #f1f5f9;
+            color: var(--primary-dark);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'SF Mono', Menlo, Consolas, monospace;
+            font-size: 0.875em;
+        }
+
+        /* ==========================================
+           Contact Box
+           ========================================== */
+        .contact-box {
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+            border-radius: 12px;
+            padding: 2.5rem;
+            margin-top: 2rem;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .contact-header {
+            color: white;
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .contact-header .material-icons {
+            font-size: 32px;
+        }
+
+        .contact-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .contact-info {
+            color: white;
+        }
+
+        .contact-label {
+            font-size: 0.875rem;
+            opacity: 0.9;
+            margin-bottom: 0.25rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .contact-name {
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+
+        .contact-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: white;
+            color: var(--primary-color);
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        .contact-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+        }
+
+        .contact-btn .material-icons {
+            font-size: 20px;
+        }
+
+        /* ==========================================
+           Info / Highlight Boxes
+           ========================================== */
+        .info-box {
+            background: #ecfeff;
+            border-left: 4px solid var(--primary-color);
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+        }
+
+        .info-box p {
+            margin-bottom: 0;
+            color: var(--text-dark);
+        }
+
+        .nope-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 0.75rem;
+            margin: 1.5rem 0;
+            list-style: none;
+            padding: 0;
+        }
+
+        .nope-list li {
+            background: var(--bg-white);
+            border-radius: 8px;
+            padding: 0.85rem 1rem;
+            box-shadow: var(--shadow);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.95rem;
+            color: var(--text-dark);
+        }
+
+        .nope-list li .material-icons {
+            color: #dc2626;
+            font-size: 20px;
+            flex-shrink: 0;
+        }
+
+        /* ==========================================
+           Footer
+           ========================================== */
+        .footer {
+            background: var(--text-dark);
+            color: white;
+            padding: 3rem 0 1.5rem;
+            margin-top: 80px;
+        }
+
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        .footer-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .footer-logo {
+            width: 40px;
+            height: 40px;
+            border-radius: 8px;
+        }
+
+        .footer-text {
+            font-size: 0.875rem;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: white;
+        }
+
+        .footer-bottom {
+            max-width: 800px;
+            margin: 2rem auto 0;
+            padding: 2rem 20px 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            font-size: 0.875rem;
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        /* ==========================================
+           Animations
+           ========================================== */
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ==========================================
+           Responsive Design
+           ========================================== */
+        @media (max-width: 768px) {
+            .page-title {
+                font-size: 2rem;
+            }
+
+            .section-title {
+                font-size: 1.5rem;
+            }
+
+            .contact-content {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .contact-btn {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .footer-links {
+                flex-direction: column;
+                gap: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 40px 20px;
+            }
+
+            .card {
+                padding: 1.5rem;
+            }
+
+            .page-meta {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+
+        /* ==========================================
+           Accessibility
+           ========================================== */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation: none !important;
+                transition: none !important;
+            }
+        }
+
+        a:focus,
+        .contact-btn:focus {
+            outline: 2px solid var(--primary-color);
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <img src="images/icon.png" alt="Points Logo" class="logo">
+            <div class="brand">
+                <div class="brand-name">Points (Точки)</div>
+                <div class="brand-tagline">Classic territory-capture game</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Page Header -->
+        <div class="page-header">
+            <h1 class="page-title">
+                <span class="material-icons">privacy_tip</span>
+                Privacy Policy
+            </h1>
+            <div class="page-meta">
+                <div class="meta-item">
+                    <span class="material-icons">event</span>
+                    <span>Effective Date: May 23, 2026</span>
+                </div>
+                <div class="meta-item">
+                    <span class="material-icons">update</span>
+                    <span>Last Updated: May 23, 2026</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Introduction -->
+        <section>
+            <h2 class="section-title">
+                <span class="material-icons">description</span>
+                Introduction
+            </h2>
+            <div class="card">
+                <p>This Privacy Policy describes how <strong>Serhii Belei</strong> ("we", "us", or "our") handles your information when you use the <strong>Points (Точки)</strong> mobile game ("the App"). The App is published on iOS and Android under the bundle identifier <code>com.crc83.pointsmobile</code>.</p>
+                <p>Points is a classic territory-capture board game — a TypeScript port of the original Pascal "Точки" written by the same developer in the late 1990s in Ivano-Frankivsk, Ukraine. The App is free, contains no advertising, and offers no in-app purchases.</p>
+                <p>We have deliberately built the App to collect as little information as possible. There are no user accounts, no email sign-in, and no analytics SDKs. This document explains exactly what data is involved and where it lives.</p>
+            </div>
+        </section>
+
+        <!-- Information We Collect -->
+        <section>
+            <h2 class="section-title">
+                <span class="material-icons">folder_open</span>
+                Information We Handle
+            </h2>
+
+            <div class="card">
+                <h3 class="section-subtitle">Stored only on your device</h3>
+                <p>The following preferences are saved locally on your device (in the app's sandboxed <code>AsyncStorage</code>) so the App remembers your choices between sessions. They <strong>never leave your device</strong> unless you actively start an online multiplayer match (see next subsection):</p>
+                <ul>
+                    <li><strong>Nickname</strong> — a free-form display name you choose in Settings. Defaults to <code>Player</code>. You can change or clear it at any time.</li>
+                    <li><strong>Theme</strong> — <code>Modern</code> or <code>Retro</code>.</li>
+                    <li><strong>Default piece colour</strong> — a numeric ID (1–16) for your preferred token colour.</li>
+                    <li><strong>Country</strong> — an optional ISO 3166-1 alpha-2 code (e.g. <code>UA</code>, <code>US</code>) that shows a flag next to your nickname. Set in Settings, can be left blank.</li>
+                    <li><strong>Online rejoin token</strong> — when you join an online room, the App stores <code>{roomCode, playerToken}</code> locally so it can reconnect to that same in-progress match after a brief network drop. This entry is overwritten on your next online game and cleared when you leave a room.</li>
+                </ul>
+                <p>That is the complete list of locally persisted data.</p>
+
+                <h3 class="section-subtitle">Sent to our multiplayer server (only when you play Online)</h3>
+                <p>The App has three modes. <strong>Single Player</strong> (vs the built-in AI) and <strong>Multi Player</strong> (hot-seat on one device) run entirely offline and send no data anywhere. They do not require a network connection.</p>
+                <p>The <strong>Online</strong> mode connects via WebSocket to a server we operate. Only in that mode, and only for the duration of the online match, the App sends:</p>
+                <ul>
+                    <li>Your <strong>nickname</strong> and <strong>piece colour</strong> so other players in the room can see them.</li>
+                    <li>Your <strong>country code</strong>, if you chose one, so the room HUD can render a flag.</li>
+                    <li>The <strong>room code</strong> you are joining or creating (a four-letter string).</li>
+                    <li>Your <strong>game moves</strong> (the coordinates you tap on the board) so the server can relay them to your opponents.</li>
+                    <li>An <strong>ephemeral player token</strong> that the server generates when you join, used only to reconnect to the same room if your connection drops.</li>
+                </ul>
+                <p>We do not collect your real name, email address, phone number, photos, contacts, location, advertising identifier, or any payment information at any point. We never ask for them, and there is no mechanism in the App to send them.</p>
+            </div>
+        </section>
+
+        <!-- What We Do NOT Collect -->
+        <section>
+            <h2 class="section-title">
+                <span class="material-icons">block</span>
+                What We Do <em>Not</em> Collect
+            </h2>
+            <div class="card">
+                <p>For transparency, here is an explicit list of things the App <strong>does not</strong> collect or use:</p>
+                <ul class="nope-list">
+                    <li><span class="material-icons">cancel</span>Email address or account credentials</li>
+                    <li><span class="material-icons">cancel</span>Google, Apple, or Facebook sign-in</li>
+                    <li><span class="material-icons">cancel</span>Firebase, Google Analytics, Sentry, Mixpanel, etc.</li>
+                    <li><span class="material-icons">cancel</span>Advertising or AdMob SDKs</li>
+                    <li><span class="material-icons">cancel</span>IDFA / Android Advertising ID</li>
+                    <li><span class="material-icons">cancel</span>Precise or coarse location</li>
+                    <li><span class="material-icons">cancel</span>Contacts, photos, microphone, camera</li>
+                    <li><span class="material-icons">cancel</span>Crash-reporting telemetry to third parties</li>
+                    <li><span class="material-icons">cancel</span>Push-notification tokens (no push is sent)</li>
+                    <li><span class="material-icons">cancel</span>Payment information (the App is free)</li>
+                </ul>
+                <p>The App requests no runtime permissions on either platform beyond standard network access.</p>
+            </div>
+        </section>
+
+        <!-- Third-Party Services -->
+        <section>
+            <h2 class="section-title">
+                <span class="material-icons">extension</span>
+                Third-Party Services
+            </h2>
+            <div class="card">
+                <p><strong>None.</strong> The App does not embed any third-party analytics, advertising, attribution, or backend-as-a-service SDK.</p>
+                <p>The only network destination the App contacts is the <strong>Points multiplayer server</strong> operated by the developer (Serhii Belei). It is reached only when you tap into the Online mode and is used solely for matchmaking and relaying moves between players in the same room.</p>
+            </div>
+        </section>
+
+        <!-- Data Storage & Security -->
+        <section>
+            <h2 class="section-title">
+                <span class="material-icons">security</span>
+                Data Storage &amp; Security
+            </h2>
+            <div class="card">
+                <p><strong>On your device:</strong> the preferences listed above are kept in the App's sandboxed storage area, accessible only to the App itself under standard iOS and Android security guarantees. Uninstalling the App removes them completely.</p>
+                <p><strong>On the server:</strong> the multiplayer server holds room state — players, colours, board moves — in memory for the duration of the match. No database is used. Once all players leave a room or the match ends, the state is discarded.</p>
+                <p>All connections between the App and the multiplayer server use TLS (encrypted WebSocket, <code>wss://</code>).</p>
+            </div>
+        </section>
+
+        <!-- Data Retention -->
+        <section>
+            <h2 class="section-title">
+                <span class="material-icons">schedule</span>
+                Data Retention
+            </h2>
+            <div class="card">
+                <p><strong>Local data</strong> stays on your device until you either change a preference (overwriting it), clear the App's storage from your device settings, or uninstall the App.</p>
+                <p><strong>Server data</strong> is ephemeral. There is no persistent record of who joined which room, no chat log, no match history, and no leaderboard. Once a room is empty it is forgotten.</p>
+            </div>
+        </section>
+
+        <!-- Children's Privacy -->
+        <section>
+            <h2 class="section-title">
+                <span class="material-icons">child_care</span>
+                Children's Privacy
+            </h2>
+            <div class="card">
+                <p>Points is a simple board game with no violent or adult content, and is suitable for all ages. We do not knowingly collect personal information from anyone, including children under 13. As described above, the App requires no account and collects no identifying information.</p>
+                <p>If you are a parent or guardian and have any concerns, please contact us at the email address below.</p>
+            </div>
+        </section>
+
+        <!-- Your Rights -->
+        <section>
+            <h2 class="section-title">
+                <span class="material-icons">gavel</span>
+                Your Rights
+            </h2>
+            <div class="card">
+                <p>Because the App does not maintain user accounts and the multiplayer server holds nothing past the end of a match, the most effective ways to exercise your rights are direct:</p>
+                <ul>
+                    <li><strong>Delete all local data:</strong> uninstall the App, or clear its storage from your device settings.</li>
+                    <li><strong>Stop sending data to the server:</strong> do not use the Online mode. Single Player and hot-seat Multi Player work fully offline.</li>
+                    <li><strong>Change or remove your nickname / country / colour:</strong> open the in-app Settings screen.</li>
+                </ul>
+                <p>If you live in a jurisdiction (such as the EU/EEA under GDPR, the UK under UK GDPR, or California under CCPA/CPRA) that grants you specific rights of access, correction, deletion, portability, or objection, please contact us using the address below and we will respond within 30 days.</p>
+            </div>
+        </section>
+
+        <!-- Changes to This Policy -->
+        <section>
+            <h2 class="section-title">
+                <span class="material-icons">sync</span>
+                Changes to This Policy
+            </h2>
+            <div class="card">
+                <p>We may update this Privacy Policy from time to time — for example, if a future version of the App adds a new feature that changes what data is involved. When that happens, the "Last Updated" date at the top of this page will change, and the previous text will be replaced in this same document.</p>
+                <p>Material changes will be highlighted in the relevant store listing's release notes. Continued use of the App after a change indicates acceptance of the updated policy.</p>
+            </div>
+        </section>
+
+        <!-- Contact Us -->
+        <section>
+            <h2 class="section-title">
+                <span class="material-icons">contact_mail</span>
+                Contact Us
+            </h2>
+            <div class="card">
+                <p>Questions, concerns, or requests about this Privacy Policy or about how the App handles data? Please get in touch:</p>
+            </div>
+
+            <div class="contact-box">
+                <h3 class="contact-header">
+                    <span class="material-icons">person</span>
+                    Get in Touch
+                </h3>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-label">Developer</div>
+                        <div class="contact-name">Serhii Belei</div>
+                    </div>
+                    <a href="mailto:sergiy.beley@gmail.com" class="contact-btn">
+                        <span class="material-icons">email</span>
+                        Send Email
+                    </a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <img src="images/icon.png" alt="Points" class="footer-logo">
+                <div class="footer-text">Points (Точки) · Classic territory-capture game</div>
+            </div>
+            <div class="footer-links">
+                <a href="mailto:sergiy.beley@gmail.com">Contact</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2026 Serhii Belei · Points (Точки) · All Rights Reserved
+        </div>
+    </footer>
+</body>
+</html>
